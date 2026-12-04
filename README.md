@@ -1,1 +1,1 @@
-# hello-world
+# hello-world მე ვარ ლაშა დევაძე 10x-ის სტუდენტი.
